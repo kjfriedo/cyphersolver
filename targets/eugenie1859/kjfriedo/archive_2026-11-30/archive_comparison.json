@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-30",
+  "original_sha256": "cbdc3d81cc45e29edc8f4cffc393ab7842e29c6a8e8b130db03d146879116c68",
+  "original_groups_by_folio": {
+    "f7r": 13,
+    "f10r": 9,
+    "f11r": 58,
+    "f12r": 135
+  },
+  "comparisons": [
+    {
+      "folio": "f10r",
+      "witness_id": "AN144-v184",
+      "key_variant": "unlabelled",
+      "groups": 9,
+      "equal_groups": 9,
+      "differences": []
+    },
+    {
+      "folio": "f11r",
+      "witness_id": "AN144-v181",
+      "key_variant": "ancien",
+      "groups": 31,
+      "equal_groups": 31,
+      "differences": []
+    },
+    {
+      "folio": "f11r",
+      "witness_id": "AN144-v181",
+      "key_variant": "nouveau",
+      "groups": 27,
+      "equal_groups": 26,
+      "differences": [
+        {
+          "original_ordinal": 55,
+          "variant_ordinal": 24,
+          "original_code": "1162",
+          "archive_code": "2162",
+          "note": "Running line 2162; below it a separate marginal 1162 is glossed tard. Contributed f11r has 1162 here; preserve both witnesses."
+        }
+      ]
+    }
+  ],
+  "f11_model_anchor_conflicts": [
+    {
+      "ordinal": 20,
+      "code": "616",
+      "model_value": "à",
+      "archive_gloss": "par",
+      "key_variant": "ancien"
+    },
+    {
+      "ordinal": 29,
+      "code": "616",
+      "model_value": "à",
+      "archive_gloss": "par",
+      "key_variant": "ancien"
+    },
+    {
+      "ordinal": 43,
+      "code": "1299",
+      "model_value": "division",
+      "archive_gloss": "puis",
+      "key_variant": "nouveau"
+    },
+    {
+      "ordinal": 46,
+      "code": "2041",
+      "model_value": "est",
+      "archive_gloss": "par",
+      "key_variant": "nouveau"
+    },
+    {
+      "ordinal": 56,
+      "code": "1308",
+      "model_value": "à",
+      "archive_gloss": "par",
+      "key_variant": "nouveau"
+    }
+  ],
+  "scope": "Prince correspondence only; no values merged into Lasry's Emperor-Empress key or f12r",
+  "f12_header_discrepancy": {
+    "contributed_groups": 135,
+    "reported_header_groups": 133,
+    "status": "unresolved"
+  },
+  "interpretation": "Numeric counterpart match with one running-line variant; not a new ciphertext-only solution"
+}
