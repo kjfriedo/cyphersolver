@@ -1,9 +1,9 @@
 # Rebuild the site (docs/) whenever main changes or a pull request opens, closes or merges, so the generated pages
 # (catalogue "Where things stand", its open-PR card, write-ups, contributors, search index, README glance) never
 # lag behind the repository. The build is stdlib-only Python; gh lists the open PRs for the catalogue card.
-# main is protected by a ruleset that requires pull requests; the Actions bot cannot bypass it on a personal repo, so
-# the commit below is pushed with the write deploy key in REBUILD_DEPLOY_KEY (deploy keys bypass the rule). Deploy-key
-# pushes do trigger workflows, so the job skips the push event of its own "Site: rebuild" commit.
+# REBUILD_DEPLOY_KEY is optional: protected repositories can supply a write deploy key; forks without it
+# use the repository-scoped GITHUB_TOKEN with contents: write on the rebuild job. Only trusted main is built.
+# Deploy-key pushes can trigger workflows, so the job skips its own "Site: rebuild" push events.
 name: Rebuild site
 
 on:
@@ -16,7 +16,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: read                # the push goes through the deploy key, not GITHUB_TOKEN
+  contents: read                # other jobs keep read-only access by default
   pull-requests: read
 
 concurrency:
@@ -25,6 +25,9 @@ concurrency:
 
 jobs:
   rebuild:
+    permissions:
+      contents: write           # fallback push credential when REBUILD_DEPLOY_KEY is absent
+      pull-requests: read
     if: "github.event_name != 'push' || !startsWith(github.event.head_commit.message, 'Site: rebuild')"
     runs-on: ubuntu-latest
     steps:
