@@ -1,0 +1,24 @@
+witness_id	key_variant	code	gloss	location	note
+AN144-v181	ancien	616	par	body	Both occurrences are glossed par, not the model anchor à.
+AN144-v181	nouveau	1299	puis	body	Direct gloss; contradicts division in the word-model anchor for the matching f11r sequence.
+AN144-v181	nouveau	2041	par	body	Direct gloss; not est in this witness.
+AN144-v181	nouveau	1308	par	body	Direct gloss; not à in this witness.
+AN144-v181	nouveau	2079	Division	body	Capitalization retained from source gloss.
+AN144-v181	nouveau	2218	d’Autemarre	body	Direct whole-name gloss.
+AN144-v181	nouveau	1162	tard	margin	Marginal annotation, not the running-line token 2162; do not conflate the two.
+AN144-v184	unlabelled	2157	à	body	Direct gloss.
+AN144-v184	unlabelled	1327	Plaisance	body	Direct place-name gloss.
+AN144-v184	unlabelled	612	2	body	Numeral 2, normalized to deux only in prose.
+AN144-v184	unlabelled	796	mille	body	Direct gloss.
+AN144-v184	unlabelled	1293	français	body	Direct gloss.
+AN144-v184	unlabelled	114	à	body	Direct gloss.
+AN144-v184	unlabelled	1818	fl	body	Word fragment, not a whole word.
+AN144-v184	unlabelled	1828	or	body	Word fragment; retain 1828, not 1898.
+AN144-v184	unlabelled	541	ence	body	Word fragment; 1818 1828 541 gives Florence in this witness.
+AN144-v185	unlabelled	1327	Plaisance	body	Direct final place-name gloss.
+AN144-v185	unlabelled	1014	venir	body	Direct gloss.
+AN144-v186	unlabelled	1327	Plaisance	body	Direct place-name gloss.
+AN144-v186	unlabelled	2218	d’Autemarre	body	Direct gloss, repeated on the sheet.
+AN144-v186	unlabelled	114	à	body	Direct gloss.
+AN144-v186	unlabelled	461	Lodi	body	Direct place-name gloss.
+AN144-v196	unlabelled	467	Mantoue	body	Direct place-name gloss; message 29 June, receipt 30 June.
