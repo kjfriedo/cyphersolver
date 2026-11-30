@@ -8,6 +8,33 @@ Status: no write-up of our own (result by George Lasry, presented on docs/eugeni
 
 Earlier status (before the 22 Oct 2026 reading audit): no write-up of our own (result by George Lasry, presented on docs/eugenie1859.html)
 
+## 30 November 2026: archival witnesses for the separate Prince correspondence
+
+This addition concerns the Prince streams in `kjfriedo/`, **not** George Lasry’s
+Emperor–Empress key or the reported reading percentages above. See the
+[dated source audit](kjfriedo/archive_2026-11-30/ARCHIVE_AUDIT.md).
+
+- AN 400AP/144, vue 184: all nine contributed f10r groups match a glossed telegram
+  from Milan dated 10 June. In this witness **1327 = Plaisance**.
+- AN 400AP/144, vue 181: 57/58 contributed f11r groups match the old/new-key
+  parallel message dated **4 June 1859**. The running line has 2162 where the
+  contributed stream has 1162; the AN margin separately gives 1162 = tard.
+- The matching f11r nouveau glosses give **1299 = puis, 2041 = par, 1308 = par**,
+  and ancien 616 = par. The contrary word-model anchors in the original TSV must
+  not be treated as verified values. That immutable file is preserved as received.
+- Other June telegrams in AN 400AP/144, vues 185–186, directly gloss 1327 as
+  Plaisance. This does not settle every occurrence of 1327 under another key.
+- AN 400AP/118, vues 511–518: a manuscript copy of the Prince’s letter to
+  Bon-Compagni, Florence, 9 June 1859, contains the Tuscany/equipment passage
+  previously used as an external plaintext candidate. Alignment to a cipher
+  remains to be demonstrated.
+
+The new files record primary-image locators, selected manuscript glosses and a
+reproducible numeric comparison. No whole new letter is claimed deciphered.
+The family material remains sibling context under the one-key/one-entry rule;
+no Prince key has been merged into the Emperor–Empress profile’s system or texts.
+
+
 ## Source
 
 This result is George Lasry's, obtained with ChatGPT Astra 6 and Anthropic Opus 5.5 and reported in "BnF cipher research" (10 October 2026), which he sent to Daniel Bourdeau on 13 October 2026 for publication here. The transcription, the key and the reading are his. This repository only spot-checked one sample against the Gallica image (below); it did not re-solve the cipher.
@@ -178,3 +205,4 @@ Lasry sent his report on this item as a PDF, extracted with `research/reading_au
 - [x] print: no edition of the unread passages found
 - [n/a] key-rebuild: the key reconstruction is George Lasry's, not this project's work
 - [x] retry: his full Readable text (24 Oct 2026) read and measured; holes left as he marks them
+
