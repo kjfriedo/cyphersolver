@@ -26,3 +26,16 @@ Licence: the transcription and annotations in this TSV are released under CC BY 
 (Gallica btv1b52517729k). The manuscript images are not included; source gallica.bnf.fr / BnF.
 
 Jozef Krajčovič (`kjfriedo`)
+
+## Source audit, 30 November 2026 — read before using the anchors
+
+The TSV above is retained byte for byte as the contribution received on 3 November.
+Its `anchor_word_model*` values are hypotheses, not a contemporary key. The new
+[archival comparison](archive_2026-11-30/ARCHIVE_AUDIT.md) identifies a numeric counterpart
+of f10r (9/9 groups) and f11r (57/58 groups, with one annotated source variant) in AN
+400AP/144. The matching f11r nouveau sequence is glossed **1299 = puis, 2041 = par,
+1308 = par**; ancien **616 = par**. These supersede the contrary model anchors for
+that matched witness. Do not propagate either the old model values or these glosses
+to f7r/f12r without a separate same-key check. The f11r counterpart is dated 4 June
+1859; the 11 June Plaisance/d’Autemarre dispatch is a different source document.
+See the audit for the 1162/2162 distinction and for the unresolved 135-versus-133 count.
