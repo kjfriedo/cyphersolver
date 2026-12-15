@@ -190,6 +190,12 @@
    "kind": "reading",
    "what": "Transcribed the Berlin marginal decipherment of both cipher blocks and translated it (transcription/berlin_marginal_decipherment.md). Key alignment not yet done.",
    "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "solver", "technique": ["simulated annealing", "plaintext matching"],
+   "what": "Monotone segmentation of the block-1 decipherment (273 letters) into the 164 non-null groups, scored on agreement of repeated groups (keys/align_seg.py). Six restarts, six different keys, 9-13 of 19 repeated pairs satisfied; only 1059=e recurs. Code heavily homophonic; key not fixed by this text alone.",
+   "result": "failed"
   }
  ],
  "outcome": {

@@ -23,3 +23,4 @@
 - 2026-12-15: received scans 0001 (cover) and 0003 (Bl. 57v); 57v transcribed (end of the text: Courland, Anhalt-Zerbst, Hesse-Homburg). Bl. 57r (cipher page) still missing.
 - 2026-12-15: Bl. 57r seen on a phone screenshot: same opening, same groups (1320 365 1700 1041 ...), same clear passage as the Bratislava sheet; marginal decipherment present. Identity confirmed; full-resolution scan needed to transcribe the decipherment.
 - 2026-12-15: full scan of Bl. 57r: block 1 = the Bratislava 176 groups (170 equal, 6 reading differences); marginal decipherment of both blocks transcribed; Moscow letter read from the existing Berlin decipherment. Key alignment still to do.
+- 2026-12-15: alignment search on block 1 (keys/align_seg.py): underdetermined, six restarts give six keys; only 1059=e recurs. Letters per group: block 1 1.7, block 2 about 3.4. Waiting for the 1745 key.
