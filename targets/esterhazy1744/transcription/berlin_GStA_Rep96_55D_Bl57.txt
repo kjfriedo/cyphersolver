@@ -1,0 +1,27 @@
+# GStA PK, I. HA Rep. 96 Nr. 55 D, Bl. 57r-v: Mardefeld to Frederick II, "Moscau ce 5e Octobre 1744" (the received despatch).
+# Transcribed 15 Dec 2026 from the GStA scan (Auftrag Nr. 74445, file I_HA_Rep_96_Nr_55_D_0002, sent as JPG 2631x3945).
+# First pass, one reader. "?" = unsure; [x] = struck through in the manuscript; "e" after 1104 is a superscript in the MS.
+#
+# Clear: Moscau ce 5e Octobre 1744. / J'ai reçu avec un tres profond respect les Re- et Postscripts de Votre Majesté en date du 15e Septembre.
+# BLOCK 1 (176 groups; identical in content to the Bratislava sheet, SNA Esterházy box 636)
+1320 365 1700 1041 532 1240 680 941 1512 624 636 913 1370 661 1337 794
+1067 3225 1491 989 54 468 1112 220 625 1053 960 850 711 1437 1103 1140 1581 300
+827 672 1344 976 431 795 1137 198 1287 183 980 423 1599 129 674 1416 177 1290
+1246 1615 108 536 1491 633 1049 132 1217 231 1472 862 1513 1252 1631 7 416 626
+1466 1486 1280 432 658 180 3297 1603 536 661 1440 1487 811 711 83 280 455
+3049 3085 863 438 1228 796 1613 1337 1592 19 316 1104e 1013 722 1659 1059
+301 3096 24 166 1000 1220 1704 887 275 1387 1127 1124 1511 77 1331 963 44
+815 307 1147 609 635 3223 1108 132 1295 193 940 1337 1448 1582 806 1137 1737
+1368 769 1437 1001 3049 1636 1340 1245 478 210 1599 414 618 3030 3101 1117
+1276 879 680 492 1412 1384 910 3192 1240 795 576 1490 856 1440 1403 1631 536
+264 3058 480 673 1059 3018
+# Clear: La refutation de l'Imprimé de la Cour de Vienne est trop solide, pour ne pas convaincre les personnes impartiales ... (to) ... qu'on demande pour le Duché de Schleswig rencontrera des grandes difficultés.
+# BLOCK 2 (about 107 groups; not on the published Bratislava sample)
+3200 1535 13 300 1568 121 588 1437 1684 1059 242 659 440 1337 850 1576
+1609 [1354] 366 1174 580 670 1395 1104 1332 972 3186 569 1260 718 1257 929
+1250 713 369 300 1494 254 1229 301 421 1215 904 1504 956 476 738 64
+1694 3348 1386 760 36 839 680 3250 1701 131 916 491 1240 1599 1296 1615
+1512 409 112 1626 263 295 552 961 1237 43 800 1310 137 1136 1440 3055 1255
+1337 988 234 132 3348 3260 3092 991 3139 115 1631 1304 1504 1485 742 542
+351 1603 1721
+# Clear: Il est encore incertain si l'Impératrice arrivera cette semaine ou bien au commencement de la prochaine. Je suis etc.

@@ -178,6 +178,18 @@
    "kind": "literature search",
    "what": "GStA PK reply to the contributor's enquiry: I. HA Rep. 96 Nr. 55 D, Bl. 57r-v holds a partly enciphered report of Mardefeld dated 5 Oct 1744 with a probable marginal decipherment; Rep. 9 L 8 b holds a Mardefeld cipher of 1745; Rep. 11 Nr. 6749 (reports Aug-Dec 1744) closed until about Jan 2027. Not yet compared with the Bratislava sheet.",
    "result": "partial"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "verification", "technique": ["plaintext matching"],
+   "what": "Full scan of GStA I. HA Rep. 96 Nr. 55 D, Bl. 57r (Mardefeld to Frederick II, Moscow 5 Oct 1744): block 1 has the same 176 groups as the Bratislava sheet (170 identical in place, 6 reading differences from the low-resolution figure), and a contemporary marginal decipherment gives its plaintext (62 words, one word unsure).",
+   "result": "worked"
+  },
+  {
+   "date": "2026-12-15",
+   "kind": "reading",
+   "what": "Transcribed the Berlin marginal decipherment of both cipher blocks and translated it (transcription/berlin_marginal_decipherment.md). Key alignment not yet done.",
+   "result": "worked"
   }
  ],
  "outcome": {
