@@ -194,3 +194,13 @@ Bl. 57v holds only the end of the text, in the same narrow column as the margina
 > n'a fait aucune démarche en faveur du Prince d'Anhalt-Zerbst, touchant le Duché de Courlande, aussi ne sait Elle le faire de bonne grâce, après avoir recommandé le Prince de Hesse-Hombourg.
 
 (Reading of 15 Dec 2026, not checked by a second reader.) The subject, Courland and the Prince of Anhalt-Zerbst against the Prince of Hesse-Homburg, matches Frederick's postscript of 29 Oct 1744 to Mardefeld (PC III, no. 1621), which answers Mardefeld's idea that the Courland estates might ask for the Prince of Zerbst. Not yet compared with the Bratislava groups: that needs Bl. 57r.
+
+### 15 Dec 2026: Bl. 57r matches the Bratislava sheet
+
+A phone screenshot of Bl. 57r (contributor's Drive, low resolution, about 860 px wide) is enough to settle the identity:
+
+- Heading "Moscau ce 5e Octobre 1744", opening "J'ai reçu avec un très profond respect les Re- et Postscripts de Votre Majesté en date du 15e Septembre.", then a cipher block of about 12 lines, then "La refutation de l'Imprimé de la Cour de Vienne est trop solide, pour ne pas convaincre les personnes impartiales …". All as on the Bratislava sheet.
+- The groups agree: Berlin line 1 reads 1320 365 1700 1041 532 1240 680 991 1512 624 636 913 1370 661 1337 794, Berlin line 2 starts 1067 3225 1491 989 54 468 1112 220 625 1056 960 850 711 1437 1103 1140 1581 300. That is the Bratislava sequence with different line breaks (Bratislava has 941 where Berlin seems to have 991: to check on the full scan).
+- The left margin carries a contemporary decipherment in clear French, beginning roughly "Puisque l'Impératrice …", with "l'affaire de la triple alliance", "l'Ambassadeur de Suède", "Woronzow" legible at this resolution; not transcribed yet. Bl. 57r has a second cipher block lower down (about 7 lines), also with marginal text.
+
+**Result:** the Bratislava sheet (SNA, Esterházy, box 636) is a copy of Mardefeld's report to Frederick II, Moscow, 5 Oct 1744, received in Berlin as GStA I. HA Rep. 96 Nr. 55 D, Bl. 57. The sender hypothesis of 3 Nov 2026 is confirmed. The Berlin marginal decipherment is external plaintext for the key: method expected *key recovered based on plaintext from external sources*, once the full-resolution scan of Bl. 57r is transcribed and aligned.

@@ -21,3 +21,4 @@
 - 2026-11-18: order for the 1745 Mardefeld cipher (I. HA Rep. 9, L 8 b) sent to the GStA PK; folios and count left for the archivist to fill. Awaiting cost estimate.
 - 2026-11-24: GStA (Zeichen 653#00002#1090#0009): the 1745 Mardefeld cipher in Rep. 9 L 8 b needs about 25 scans; quote about 100 EUR as TIFF or about 12.50 EUR as JPG. JPG recommended.
 - 2026-12-15: received scans 0001 (cover) and 0003 (Bl. 57v); 57v transcribed (end of the text: Courland, Anhalt-Zerbst, Hesse-Homburg). Bl. 57r (cipher page) still missing.
+- 2026-12-15: Bl. 57r seen on a phone screenshot: same opening, same groups (1320 365 1700 1041 ...), same clear passage as the Bratislava sheet; marginal decipherment present. Identity confirmed; full-resolution scan needed to transcribe the decipherment.
