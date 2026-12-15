@@ -184,3 +184,13 @@ Reply from the GStA PK (Stephan Utpatel, Referat II 1. a, Geschäftszeichen 653#
 **What this changes.** A report from Mardefeld, Moscow, 5 Oct 1744, partly enciphered, is now confirmed to exist. That supports the sender hypothesis strongly, but it is not yet proof that the Esterházy sheet is a copy of the same text: the clear passages and the groups must still be compared on the scan.
 
 **Next step.** Order scans of Rep. 96 Nr. 55 D, Bl. 57r–v. If the clear text and the groups match, the marginal decipherment gives the plaintext (method: *key from external plaintext*; the Berlin copy is a separate document from the Bratislava sheet). Then order the 1745 Mardefeld cipher (Rep. 9 L 8 b) to test whether it is the same code, and look for the rescript of 15 Sept in Rep. 81 Nr. 13/14.
+
+## 15 Dec 2026: first scans from the GStA (Auftrag Nr. 74445)
+
+Delivered as a zip (GStA Zeichen 653#00002#1090#0014). Received here so far: the file cover (`I_HA_Rep_96_Nr_55_D_0001.tif`, "Rep. 96 Geh. Zivilkabinett, ältere Periode, Nr. 55 D, Bd. IV") and Bl. 57v (`..._0003.tif`, stamp "57"). Bl. 57r, the page with the cipher and most of the marginal decipherment, has not reached us yet (presumably `..._0002.tif`).
+
+Bl. 57v holds only the end of the text, in the same narrow column as the marginal decipherment:
+
+> n'a fait aucune démarche en faveur du Prince d'Anhalt-Zerbst, touchant le Duché de Courlande, aussi ne sait Elle le faire de bonne grâce, après avoir recommandé le Prince de Hesse-Hombourg.
+
+(Reading of 15 Dec 2026, not checked by a second reader.) The subject, Courland and the Prince of Anhalt-Zerbst against the Prince of Hesse-Homburg, matches Frederick's postscript of 29 Oct 1744 to Mardefeld (PC III, no. 1621), which answers Mardefeld's idea that the Courland estates might ask for the Prince of Zerbst. Not yet compared with the Bratislava groups: that needs Bl. 57r.

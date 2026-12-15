@@ -20,3 +20,4 @@
 - 2026-11-18: GStA (Zeichen 653#00002#1090#0006): scan order for Rep. 96 Nr. 55 D Bl. 57 passed to the digitisation workshop; invoice first, download link after payment, up to six weeks. Archivist will add the folios to an order for the 1745 Mardefeld cipher (Rep. 9 L 8 b).
 - 2026-11-18: order for the 1745 Mardefeld cipher (I. HA Rep. 9, L 8 b) sent to the GStA PK; folios and count left for the archivist to fill. Awaiting cost estimate.
 - 2026-11-24: GStA (Zeichen 653#00002#1090#0009): the 1745 Mardefeld cipher in Rep. 9 L 8 b needs about 25 scans; quote about 100 EUR as TIFF or about 12.50 EUR as JPG. JPG recommended.
+- 2026-12-15: received scans 0001 (cover) and 0003 (Bl. 57v); 57v transcribed (end of the text: Courland, Anhalt-Zerbst, Hesse-Homburg). Bl. 57r (cipher page) still missing.
