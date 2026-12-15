@@ -223,6 +223,6 @@ Full scan of Bl. 57r received (`transcription/berlin_GStA_Rep96_55D_Bl57.txt`, `
 A constrained segmentation search (`keys/align_seg.py`: split the 273 plaintext letters into the 164 non-null groups in order, rewarding equal strings for repeated groups) does not converge: six restarts give six different keys, each satisfying only 9 to 13 of the 19 repeated-group pairs. Only 1059 = *e* recurs. Two observations:
 
 - The code is heavily homophonic: the words that repeat in the plaintext (*alliance*, *affaire*, *cette*, *de*) never share a group in block 1.
-- Block 1 has 1.7 plaintext letters per group, block 2 about 3.4 (351 letters in about 104 groups). Either block 1 holds more nulls than the 3xxx groups, or its marginal decipherment abridges. Block 2's longer whole-word codes would fit a nomenclator with words and syllables.
+- Block 1 has 1.7 plaintext letters per group, block 2 3.5 (319 letters in 90 non-null groups). Either block 1 holds more nulls than the 3xxx groups, or its marginal decipherment abridges. Block 2's longer whole-word codes would fit a nomenclator with words and syllables.
 
 So the 176 groups with their decipherment do not fix the key by themselves. The 1745 Mardefeld cipher (GStA I. HA Rep. 9 L 8 b, ordered) is the way to test and complete the alignment. The reading of the letter does not depend on the key.
